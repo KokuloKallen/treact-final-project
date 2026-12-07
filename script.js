@@ -1,7 +1,8 @@
-function openMenu() {
-    document.body.classList.add("menu--open");
-}
+function toggleMenu() {
+    const isOpen = document.body.classList.toggle("menu--open");
+    const menuButton = document.querySelector(".btn__menu");
 
-function closeMenu() {
-    document.body.classList.remove("menu--open");
+    if (menuButton) {
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+    }
 }

@@ -200,64 +200,59 @@ nav {
   filter: invert(26%) sepia(94%) saturate(7476%) hue-rotate(261deg)
     brightness(94%) contrast(115%);
 }
-.btn__menu--close {
+.modal {
   position: fixed;
-  top: 24px;
-  right: 18px;
-}
-.menu {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 378px;
-  margin: 24px 16px;
-  padding: 32px;
+  top: 80px;
+  right: 24px;
+  width: 280px;
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 12px;
   background-color: #fff;
   border: 1px solid rgb(229, 231, 235);
   border-radius: 8px;
   z-index: 4;
   visibility: hidden;
   opacity: 0;
-  transform: translateX(300%);
+  pointer-events: none;
+  transform: translateY(-8px);
   transition: all 300ms ease;
 }
-.menu--open {
-  max-height: 100vh;
-  overflow-y: hidden;
-}
-.menu--open .menu {
+.menu--open .modal {
   visibility: visible;
   opacity: 1;
-  transform: translateX(0);
+  pointer-events: auto;
+  transform: translateY(0);
 }
-.menu__links {
+.modal__links {
   width: 100%;
-  height: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
 }
-.menu__link {
+.modal__link {
+  display: block;
   color: #1a202c;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 600;
   line-height: 1.5;
-  margin: 8px 0;
-  padding-bottom: 4px;
-  border-bottom: 2px solid transparent;
+  margin: 2px 0;
+  padding: 10px 12px;
+  border-radius: 6px;
 }
-.menu__link--primary {
+.modal__link:hover {
+  background-color: #f7fafc;
+}
+.modal__link--primary {
   color: #f7fafc;
   padding: 12px 32px;
   background: #6415ff;
   border-radius: 500px;
   border: none;
+  text-align: center;
 }
-.btn__menu--close {
-  position: fixed;
-  top: 24px;
-  right: 18px;
+.modal__link--primary:hover {
+  background-color: rgba(80, 17, 204);
 }
 
 /* HEADER / ABOUT US */
